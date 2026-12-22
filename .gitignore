@@ -1,0 +1,18 @@
+# Notes et outils personnels
+_local/
+
+# Secrets et sauvegardes : ne jamais publier
+.env
+*.sauvegarde
+*.sql
+*.sql.gz
+*.tar.gz
+*.pem
+*.key
+vm_user.txt
+
+# Fichiers temporaires
+~$*
+__pycache__/
+Thumbs.db
+desktop.ini
