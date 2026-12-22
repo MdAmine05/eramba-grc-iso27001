@@ -1,0 +1,5 @@
+"Related Business Units","Name","Description","Label","Type","Potential Liabilities","Processes","Related Assets","Next Review Date","Asset Reviewer Contact","GRC Contact","Guardian","User"
+"NordShop - Informatique","A1 - Base de données clients","Données personnelles et commandes. Criticité : critique.","","Data Asset","","","","2027-12-22","User-resp.it","User-rssi","",""
+"NordShop - Informatique","A2 - Site e-commerce","Site de vente en ligne. Criticité : critique.","","Software","","","","2027-12-22","User-resp.it","User-rssi","",""
+"NordShop - Informatique","A3 - Postes de travail","Ordinateurs des employés. Criticité : moyenne.","","Hardware","","","","2027-12-22","User-resp.it","User-rssi","",""
+"NordShop - Informatique","A4 - Sauvegardes","Copies des données critiques. Criticité : élevée.","","Data Asset","","","","2027-12-22","User-resp.it","User-rssi","",""
