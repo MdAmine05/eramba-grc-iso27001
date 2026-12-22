@@ -1,0 +1,20 @@
+Tue Dec 22 02:27:52 AM +00 2026
+Ubuntu 24.04.5 LTS
+Docker version 29.10.1, build c48360f
+Docker Compose version v5.5.1
+
+NAMES            IMAGE                                     STATUS
+cron             ghcr.io/eramba/eramba:latest              Up 2 minutes
+public_proxy     caddy:2.11.9-alpine                       Up About a minute
+triggers_caddy   ghcr.io/eramba/eramba-triggers:latest     Up About a minute (healthy)
+mcp_server       ghcr.io/eramba/eramba-mcp-server:latest   Up 2 minutes (healthy)
+eramba           ghcr.io/eramba/eramba:latest              Up 2 minutes
+mysql            mysql:8.4.13-oracle                       Up 2 minutes
+redis            redis:7.4.12-alpine                       Up 2 minutes
+
+All Done. Took 48.0296s
+All done.
+All done.
+3.32.3
+
+/dev/sda2        49G   24G   23G  52% /
